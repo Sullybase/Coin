@@ -50,9 +50,9 @@ It has controller support, which is tested on mac app.
 | Action | Keyboard | PlayStation | Xbox | Nintendo |
 |---|---|---|---|---|
 | **Open Menu** | `Esc` | `□` | `X` | `Y` |
-| **Accept** | `Enter`| `✕` / `R2` | `A` / `RT` | `B` / `ZR` |
+| **Accept** | `Enter` / 'E' | `✕` / `R2` | `A` / `RT` | `B` / `ZR` |
 | **Decline** | `Shift` | `○` / `L2` | `B` / `LT` | `A` / `ZL` |
-| **Advance** | `Enter` | `R2` / `✕` | `RT` / `A` | `ZR` / `B` |
+| **Advance** | `Enter` / 'E' | `R2` / `✕` | `RT` / `A` | `ZR` / `B` |
 
 ### Actions
 | Action | Keyboard | PlayStation | Xbox | Nintendo |
@@ -127,7 +127,7 @@ Big thanks to all of my reviewers on Play2Review
 
 [Cainos' Pixel Art Platformer - Village Props](https://cainos.itch.io/pixel-art-platformer-village-props) for the flags, spikes, chain door, and magic rocks
 
-[Anokolisa' Pixel Crawler - Free Pack](https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites) for the wizard and boss rock attack
+[Anokolisa' Pixel Crawler - Free Pack](https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites) for the wizard, boss rock attack, and portal
 
 [Runica's Pixel Menu Box + Buttons](https://runica.itch.io/pixel-menu-box-buttons) for text boxes
 

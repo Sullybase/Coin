@@ -1,5 +1,6 @@
 Copyright © 2026 Sullydux (GitHub). All rights reserved.
 Effective August 7, 2026.
+Amended November 3, 2026 (added Section 4, AI Training Prohibition).
 
 This is a proprietary license. It is NOT an open-source license,
 and no rights are granted except those expressly stated below.
@@ -9,7 +10,23 @@ and no rights are granted except those expressly stated below.
 
 “Game” means The Coin Knight, including its source code, executable builds, assets,
 documentation, and other files supplied by Sullydux, except third-party
-materials identified in the credits.
+materials identified in the credits and HTML pages that do not contain game
+code.
+
+“Protected Files” means (a) all original source code, scripts, art, audio,
+music, writing, designs, and data files of the Game; (b) all Markdown (.md)
+files; and (c) all HTML (.html) files that contain game code. Protected Files
+do not include third-party materials, or any other files, including HTML pages
+that do not contain game code (such as pages that only render Markdown/readme
+content or display credits), which may contain AI-assisted content and are not
+covered by Section 4.
+
+“AI Training” means using any material, in whole or in part, directly or
+indirectly, to train, pre-train, fine-tune, distill, evaluate, benchmark, or
+otherwise develop or improve any artificial intelligence, machine learning,
+or generative model or system, including large language models,
+code-generation models, image, audio, and video models, embeddings, and
+synthetic-data pipelines, whether commercial or non-commercial.
 
 
 --------------------------------------------------------------------------
@@ -34,7 +51,27 @@ permission from Sullydux (email or other written form):
   - Third-party assets remain governed solely by their own licenses
 
 --------------------------------------------------------------------------
-4. DISCLAIMER OF WARRANTY
+4. AI TRAINING PROHIBITION
+
+The Protected Files may NOT be used for AI Training. Without prior written
+permission from Sullydux, you may NOT:
+
+  - Use the Protected Files or any part of them for AI Training.
+  - Scrape, crawl, mine, or collect the Protected Files or any part of them
+    (including from official sources, mirrors, repositories, or forks) to
+    build, expand, or maintain a dataset or corpus for AI Training.
+  - Use the Protected Files or any part of them as input to a generative AI
+    system to produce derivative works, imitations, or substantially similar
+    content.
+  - Authorize, assist, or knowingly allow anyone else to do any of the above.
+
+Sullydux expressly reserves all rights in the Protected Files, including the
+right to opt out of any text and data mining or similar exception or
+limitation under applicable law (including, where it applies, Article 4 of
+Directive (EU) 2019/790). Playing the Game does not violate this Section.
+
+--------------------------------------------------------------------------
+5. DISCLAIMER OF WARRANTY
 
 THE GAME IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -42,7 +79,7 @@ FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. SULLYDUX DOES NOT
 WARRANT THAT THE GAME WILL BE ERROR-FREE, SECURE, OR UNINTERRUPTED.
 
 --------------------------------------------------------------------------
-5. LIMITATION OF LIABILITY
+6. LIMITATION OF LIABILITY
 
 Use of the game is entirely at your own risk. To the fullest extent
 permitted by law, Sullydux shall not be liable for any direct, indirect,
@@ -52,14 +89,14 @@ not limited to data loss, hardware damage, or software damage — even if
 advised of the possibility of such damages.
 
 --------------------------------------------------------------------------
-6. GOVERNING LAW
+7. GOVERNING LAW
 
 These terms are governed by the laws of the United States of America, without
 regard to conflict-of-law principles, unless otherwise required by
 applicable local law.
 
 --------------------------------------------------------------------------
-7. OFFICIAL SOURCES
+8. OFFICIAL SOURCES
 
 Website:
   https://sullybase.github.io/Coin/
@@ -71,7 +108,7 @@ GitHub / Patreon(free):
 Any file downloaded directly from the above sources is considered official.
 
 --------------------------------------------------------------------------
-8. THIRD-PARTY ASSETS
+9. THIRD-PARTY ASSETS
 
 The game includes third-party assets. See the credits page for details:
 
@@ -81,7 +118,7 @@ This license does not override or supersede the license terms of any
 third-party asset listed there.
 
 --------------------------------------------------------------------------
-9. REFERENCE
+10. REFERENCE
 
 U.S. Copyright Office FAQ:
   https://www.copyright.gov/help/faq/faq-general.html
