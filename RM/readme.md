@@ -78,18 +78,15 @@ This game is still in active dev with more features and mechanics. It is a hobby
 ### v1.5 — New Land Expansion
 
 **New area**
-- Second arena for later-game use
-- Path to reach it
-- Hidden portal, hinted at on the map
-- Hidden portal in the cave leading to the new land
-- Shop placed near the portal entrance
+- New area of islands to explore
+- Portal to reach it
+- New shop
 
 **Enemies**
-- New enemy: spider, walking type, takes 3 hits
+- New enemy: spider, takes 3 hits
 
 **Shop**
 - Revive rune
-- Dash rune
 
 ### v1.5.1 — Menu, Settings, & Polish
 
@@ -138,6 +135,8 @@ Big thanks to all of my reviewers on Play2Review
 [Refo's NPC and Enemies](https://refo.itch.io/npc-and-enemies) for non Wizard NPC
 
 [Seliel the Shaper's Moody Mushroom](https://seliel-the-shaper.itch.io/moody-mushroom) for mushroom assets(I edited for my use case)
+
+[Ethan's Pixel Art Shop's 2D Pixel Art Spider Sprites](https://elthen.itch.io/2d-pixel-art-spider-sprites)
 
 'Menu Music' on pixabay — music
 
