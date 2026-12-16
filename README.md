@@ -128,11 +128,11 @@ Big thanks to all of my reviewers on Play2Review
 
 [Runica's Pixel Menu Box + Buttons](https://runica.itch.io/pixel-menu-box-buttons) for text boxes
 
-[Caio's Raven Fantasy Icons](https://clockworkraven.itch.io/raven-fantasy-icons) for the key, rune, and map item
+[Caio's Raven Fantasy Icons](https://clockworkraven.itch.io/raven-fantasy-icons) for the key, runes, and map item
 
 [Elvgames' Inventory Asset Pack](https://elvgames.itch.io/free-inventory-asset-pack) for hearts and boss bar
 
-[Refo's NPC and Enemies](https://refo.itch.io/npc-and-enemies) for non Wizard NPC
+[Refo's NPC and Enemies](https://refo.itch.io/npc-and-enemies) for non Wizard NPCs
 
 [Seliel the Shaper's Moody Mushroom](https://seliel-the-shaper.itch.io/moody-mushroom) for mushroom assets(I edited for my use case)
 
