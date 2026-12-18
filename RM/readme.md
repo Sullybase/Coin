@@ -7,8 +7,8 @@
 # The Coin Knight 
 
 
-### Release 4
-v1.4.3
+### Release 5
+v1.5.0
 
 [Web](https://sullybase.github.io/Coin/) or [App](https://www.patreon.com/collection/2257757)
 </div>
@@ -50,14 +50,15 @@ It has controller support, which is tested on mac app.
 | Action | Keyboard | PlayStation | Xbox | Nintendo |
 |---|---|---|---|---|
 | **Open Menu** | `Esc` | `□` | `X` | `Y` |
-| **Accept** | `Enter` / 'E' | `✕` / `R2` | `A` / `RT` | `B` / `ZR` |
+| **Accept** | `Enter` / `E` | `✕` / `R2` | `A` / `RT` | `B` / `ZR` |
 | **Decline** | `Shift` | `○` / `L2` | `B` / `LT` | `A` / `ZL` |
-| **Advance** | `Enter` / 'E' | `R2` / `✕` | `RT` / `A` | `ZR` / `B` |
+| **Advance** | `Enter` / `E` | `R2` / `✕` | `RT` / `A` | `ZR` / `B` |
 
 ### Actions
 | Action | Keyboard | PlayStation | Xbox | Nintendo |
 |---|---|---|---|---|
 | **Attack** | `Space` / `↓` | `R1` / `R2` / `D-Pad Down` | `RB` / `RT` / `D-Pad Down` | `R` / `ZR` / `D-Pad Down` |
+| **Use Revive Rune** | `H` | `Triangle` | `Y` | `X` |
 
 ---
 
@@ -74,19 +75,6 @@ Coin are gained by exploring, and as a reward to killing enemies. They can be us
 ## Updates:
 
 This game is still in active dev with more features and mechanics. It is a hobby project and I'm at school.
-
-### v1.5 — New Land Expansion
-
-**New area**
-- New area of islands to explore
-- Portal to reach it
-- New shop
-
-**Enemies**
-- New enemy: spider, takes 3 hits
-
-**Shop**
-- Revive rune
 
 ### v1.5.1 — Menu, Settings, & Polish
 
