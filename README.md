@@ -80,10 +80,6 @@ This game is still in active dev with more features and mechanics. It is a hobby
 - % complete in pause menu
     - (30% boss, 40% coins, 30% enemies)
 
-**Settings**
-- keybinds for jump & attack
-- volume (0-200%)
-
 **Polish**
 - Map shows where been
 - Can buy map as mini map
