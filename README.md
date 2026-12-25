@@ -81,8 +81,7 @@ This game is still in active dev with more features and mechanics. It is a hobby
     - (30% boss, 40% coins, 30% enemies)
 
 **Polish**
-- Map shows where been
-- Can buy map as mini map
+- More map locations
 - Add sounds: enemy killed, death
 - Few other small bugs
 
